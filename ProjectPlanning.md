@@ -22,19 +22,21 @@ The main purpose is to serve as an entry pass for the $henkaku community and to 
 
 ---
 
-## Rough Outline
+# Rough Outline
 
-### kamon NFT - membership NFT & mint page
-a kamon - 家紋 is the mebership NFT which proves active members of the Henkaku discord. To mint a kamon NFT, you need to be active and do tasks or quests and earn enough $henkaku to mint. After getting a kamon NFT, you can access all the henkaku channels. (tentative)
+## Kamon — membership NFT
 
-### badge & badge store - auth for channel or entree pass for real event
+Kamon (家紋) is the NFT that proves active membership of the Henkaku Discord. To mint your kamon NFT, you need to be active and do tasks or quests to earn enough $HENKAKU. Once you have your Kamon NFT, you can access all Henkaku channels (tentative).
 
-a badge is the entree pass for a channel in henkaku discord and real event. for example, a nurodiversity channel badge, a kosodate badge, a crypto bar badge.
-To get a badge, you can buy from badge store where you can buy whatever badge you want by $henkaku.
+## Badges and badge store — auth for channels or entry to real events
 
-### omise - shop for everything 
+A badge is an entry pass for specific channels on the Henkaku Discord and/or for real events. For example, there could be a neurodiversity channel badge, a kosodate badge, or a crypto bar badge.
 
-omise is the shop where you can buy many things by only $henkaku. for example, a bottle of juice, a bento, books, other stuff. more detail will be TBA. (tentative)
+You can buy badges from the badge store with $HENKAKU.
+
+## Omise — a shop for everything 
+
+Omise is a shop where you can buy various things with $HENKAKU. For example, a bottle of juice, a bento, or books. More details TBA (tentative).
 
 
 ---
