@@ -8,14 +8,14 @@
 
 ## Assumptions/Background.
 
-* The background is to deepen our knowledge on the use of blockchain, as it is still very limited.
+* The background is to deepen our knowledge on the use of blockchain.
 * Specifically, we do not know what kind of constraints, scalability, and effectiveness it has.
 * Therefore, through actual production activities, we will understand the usefulness and limitations of blockchain.
-* We also believe that having something that can actually be utilized will provide an opportunity to make others aware of its effectiveness and usefulness in an easy-to-understand manner.
+* We also believe that having something that can actually be utilized and will provide an opportunity to make others aware of its effectiveness and usefulness in an easy-to-understand manner.
 
 ## Objective
 
-The main purpose is to serve as an entry path for the $henkaku community and to create demand for $henkaku consumption. In addition, the purpose of the PJT is to experiment with podcasts to see if listen & interact to Earn works in conjunction with the $henkaku community. In this PJT, we would like to achieve the following three specific goals.
+The main purpose is to serve as an entry pass for the $henkaku community and to create demand for $henkaku consumption. In addition, the purpose of the PJT is to experiment with podcasts to see if listen & interact to Earn works in conjunction with the $henkaku community. In this PJT, we would like to achieve the following three specific goals.
 * Authority management and authentication mechanism using membership NFT
 * Demand for $henkaku consumption by making roles and membership NFTs available for purchase as the first step in the $henkaku economic sphere
 * Experiments on the effectiveness of NFTs by experimenting with listen & interact to Earn in conjunction with podcasts
