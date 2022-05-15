@@ -28,6 +28,13 @@ The main purpose is to serve as an entry pass for the $henkaku community and to 
 
 Kamon (家紋) is the NFT that proves active membership of the Henkaku Discord. To mint your kamon NFT, you need to be active and do tasks or quests to earn enough $HENKAKU. Once you have your Kamon NFT, you can access all Henkaku channels (tentative).
 
+## Quests
+(Explain quests here)
+
+##Claim
+(Explain Claim here)
+
+
 ## Badges and badge store — auth for channels or entry to real events
 
 A badge is an entry pass for specific channels on the Henkaku Discord and/or for real events. For example, there could be a neurodiversity channel badge, a kosodate badge, or a crypto bar badge.
