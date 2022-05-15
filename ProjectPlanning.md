@@ -30,11 +30,14 @@ Kamon (家紋) is the NFT that proves active membership of the Henkaku Discord. 
 
 
 ## Quests
-(Explain quests here)
 
+In Quests, you can earn points by entering keywords published in podcasts and other media.
+
+This is a sub-goal, but we are also experimenting with using NFT to increase media retention. If we can increase media retention, it will hint at a shift from a bias toward an emphasis on new inflows with stimulating headlines to a focus on media quality.
 
 ## Claim
-(Explain Claim here)
+
+Claim allows you to exchange points for $HENKAKU, a community token. This reward is also funded by members when they mint. This is an experiment in $HENKAKU economic system.
 
 
 ## Badges and badge store — auth for channels or entry to real events
