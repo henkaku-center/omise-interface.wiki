@@ -28,10 +28,12 @@ The main purpose is to serve as an entry pass for the $henkaku community and to 
 
 Kamon (家紋) is the NFT that proves active membership of the Henkaku Discord. To mint your kamon NFT, you need to be active and do tasks or quests to earn enough $HENKAKU. Once you have your Kamon NFT, you can access all Henkaku channels (tentative).
 
+
 ## Quests
 (Explain quests here)
 
-##Claim
+
+## Claim
 (Explain Claim here)
 
 
